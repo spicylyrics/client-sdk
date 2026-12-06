@@ -1,0 +1,45 @@
+{
+  "name": "@spicylyrics/client-sdk",
+  "version": "0.0.1",
+  "description": "Types and a loader for the Spicy Lyrics client SDK. The SDK itself loads from the Spicy Lyrics CDN.",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://developers.spicylyrics.org/docs/sdk",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/spicylyrics/client-sdk.git"
+  },
+  "bugs": "https://github.com/spicylyrics/client-sdk/issues",
+  "keywords": [
+    "lyrics",
+    "spicy-lyrics",
+    "synced-lyrics",
+    "sdk"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "bun build.ts",
+    "test": "bun test",
+    "typecheck": "tsc",
+    "prepublishOnly": "echo \"Publish from dist/: bun run build, then cd dist\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
