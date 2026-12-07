@@ -6,6 +6,8 @@ This package holds the TypeScript types and a small loader. The SDK itself loads
 
 The client SDK works for approved **Website** and **Library** apps. See the [docs](https://developers.spicylyrics.org/docs/sdk) for access, options and error codes.
 
+A browser extension doesn't load the SDK from the CDN. It ships a copy of `sdk.global.js` instead, as [In a browser extension](https://developers.spicylyrics.org/docs/sdk#in-a-browser-extension) describes.
+
 ## Install
 
 ```sh

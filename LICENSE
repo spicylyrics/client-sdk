@@ -13,7 +13,15 @@ Copyright (c) 2026 Spicy Lyrics. All rights reserved.
 
    Your users may run the Spicy Lyrics SDK in their browsers or on their
    devices as part of using your app. Copying it out of that use, saving it
-   or hosting it is not allowed.
+   or hosting it is not allowed, except as the next paragraph allows.
+
+   A browser extension may include the SDK's global build, the file
+   sdk.global.js as published on the official CDN, in its own package,
+   unchanged, and run that copy on the pages it works on. Fetch it from the
+   CDN when you build the extension; it may not be kept in a public source
+   repository. That copy does not update itself. Spicy Lyrics may stop
+   accepting copies older than a version it chooses, and those copies then
+   stop working.
 
 2. Terms. Your use of the Spicy Lyrics API and of the SDK this package loads
    is governed by the Spicy Lyrics Developer Terms at
@@ -26,7 +34,8 @@ Copyright (c) 2026 Spicy Lyrics. All rights reserved.
       not call them;
    b. make it load the Spicy Lyrics SDK from anywhere other than its
       official CDN, by any means, including import maps, proxies, service
-      workers, a copy of the SDK or a rebuild with a different address;
+      workers, a copy of the SDK or a rebuild with a different address,
+      other than a browser extension's copy that clause 1 allows;
    c. hide, block or alter the SDK's verification, its result or its box,
       other than placing the box with the challengeContainer option;
    d. make a copy of it, changed or not, or of any code that contains one,

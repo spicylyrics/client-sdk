@@ -179,6 +179,7 @@ export type ErrorCode =
   | "timeout"
   | "network_error"
   | "invalid_response"
+  | "sdk_outdated"
   | "challenge_failed"
   | "challenge_unavailable"
   | "verification_failed"
